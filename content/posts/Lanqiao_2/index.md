@@ -17,7 +17,7 @@ categories=["技术","网课"]
 
 - 也可以把 `auto-input.user.js` 拖进浏览器窗口，Tampermonkey 会弹出安装页。
 
-3.右键点击`Tampermonkey图标`，选择`"管理扩展程序"(2)`，打开扩展设置。
+3.右键点击`Tampermonkey图标`，选择`"管理扩展程序"`，打开扩展设置。
 
 4.找到并启用`允许用户脚本`切换开关。
 
